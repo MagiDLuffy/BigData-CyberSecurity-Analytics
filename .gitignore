@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Models/ML artifacts (re-generatable)
+models/*.joblib
+models/*.pkl
+
+# Temporary Outputs & Logs
+*.log
+logs/live_logs.csv
+ingestion_error.txt
+ingestion_out.log
+logs/train_error.txt
+logs/train_output.txt
+metrics_output.txt
+metrics_output_utf8.txt
+
+# Hadoop local setup binaries
+hadoop/
+
+# IDE files
+.vscode/
+.idea/
+.project
+.pydevproject
+.settings/
